@@ -14,4 +14,3 @@ class PaginaController extends Controller
             'mensagem' => $mensagem
         ]);
     }
-}

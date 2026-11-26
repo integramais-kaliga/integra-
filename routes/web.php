@@ -1,16 +1,19 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\HomeController;
-use App\Http\Controllers\PaginaController;
-use App\Http\Controllers\EntregaController;
 
-Route::get('/Ola', function () {
-    return 'Ola, LogisExpress';
+Route::get('/', function () {
+    return redirect()->route('login');
 });
 
-Route::get('/welcome', [HomeController::class, 'index']);
+Route::get('/login', function () {
+    return view('auth.login');
+})->name('login');
 
-Route::get('/sobre', [PaginaController::class, 'sobre']);
+Route::get('/cadastro', function () {
+    return view('auth.cadastro');
+})->name('cadastro');
 
-Route::get('/entregas', [EntregaController::class, 'index']);
+Route::get('/aluno', function () {
+    return view('aluno');
+})->name('aluno');

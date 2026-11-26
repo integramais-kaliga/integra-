@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #214494;
+    min-height: 100vh;
+}
+
+.pagina-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+.logo-area {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.cap {
+    font-size: 75px;
+    margin-bottom: 5px;
+}
+
+.logo-area h1 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo-area h1 span {
+    color: #ffc629;
+}
+
+.card-login {
+    background-color: white;
+    width: 400px;
+    max-width: 100%;
+    min-height: 310px;
+    padding: 25px 21px;
+    text-align: center;
+}
+
+.card-login h2 {
+    font-size: 25px;
+    margin-bottom: 35px;
+    color: black;
+}
+
+#mensagemSenha {
+    font-size: 13px;
+    margin-top: -5px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.senha-erro {
+    color: #dc3545;
+}
+
+.senha-correta {
+    color: #198754;
+}
+
+.campo-senha {
+    position: relative;
+}
+
+.campo-senha input {
+    padding-right: 45px;
+}
+
+.olho {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.campo {
+    margin-bottom: 25px;
+}
+
+.campo input {
+    width: 100%;
+    height: 53px;
+    border: none;
+    border-radius: 30px;
+    background-color: #92a6d5;
+    padding: 0 25px;
+    outline: none;
+    font-size: 15px;
+}
+
+.campo input::placeholder {
+    color: black;
+    opacity: 1;
+}
+
+.btn-login {
+    width: 170px;
+    height: 40px;
+    border: none;
+    border-radius: 6px;
+    background-color: #214494;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+    margin-top: -20px;
+}
+
+.btn-login:hover {
+    background-color: #173574;
+}
+
+.cadastro-link {
+    margin-top: 55px;
+    font-size: 13px;
+}
+
+.cadastro-link p {
+    margin-bottom: 15px;
+}
+
+.cadastro-link a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.cadastro-link a:hover {
+    text-decoration: underline;
+}
+
+.card-cadastro {
+    min-height: 418px;
+}
+
+.card-cadastro h2 {
+    margin-bottom: 35px;
+}
+
+.card-cadastro .campo {
+    margin-bottom: 12px;
+}
+
+.card-cadastro .btn-login {
+    margin-top: 18px;
+}
+
+.card-cadastro .cadastro-link {
+    margin-top: 25px;
+}
+
+@media (max-width: 500px) {
+    .logo-area h1 {
+        font-size: 21px;
+    }
+
+    .card-login {
+        width: 100%;
+    }
+}
+
+#mensagemSenha {
+    font-size: 13px;
+    margin-top: -5px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.senha-erro {
+    color: #dc3545;
+}
+
+.senha-correta {
+    color: #198754;
+}
+
+.campo-senha {
+    position: relative;
+}
+
+.campo-senha input {
+    padding-right: 50px;
+}
+
+.olho {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+}
