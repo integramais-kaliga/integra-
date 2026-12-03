@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -6,7 +7,7 @@
 }
 
 body {
-    background-color: #f4f5f9;
+    background: #f4f5f9;
     color: #333;
 }
 
@@ -17,34 +18,21 @@ body {
 
 .sidebar {
     width: 250px;
-    background-color: #242b46;
+    background: #242b46;
     color: white;
     padding: 25px 20px;
-
     display: flex;
     flex-direction: column;
-
     flex-shrink: 0;
 }
 
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 40px;
+.sidebar h2 {
+    font-size: 23px;
+    margin-bottom: 45px;
 }
 
-.logo h2 {
-    font-size: 22px;
-    color: white;
-}
-
-.logo h2 span {
+.sidebar h2 span {
     color: #8b9cf5;
-}
-
-.cap {
-    font-size: 28px;
 }
 
 .sidebar nav {
@@ -53,8 +41,7 @@ body {
     gap: 12px;
 }
 
-.sidebar nav a,
-.sair a {
+.sidebar nav a {
     text-decoration: none;
     color: #d9deef;
     padding: 13px;
@@ -62,42 +49,41 @@ body {
     transition: 0.3s;
 }
 
-.sidebar nav a:hover,
-.sidebar nav a.ativo {
-    background-color: #45527e;
+.sidebar nav a:hover {
+    background: #1c4094;
     color: white;
 }
 
-.sair {
+.sidebar form {
     margin-top: auto;
 }
 
-.sair a {
-    display: block;
-}
-
-.sair a:hover {
-    background-color: #45527e;
+.sair {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 13px;
 }
 
 .conteudo {
     flex: 1;
-    padding: 35px;
     min-width: 0;
+    padding: 35px;
 }
 
-/* TOPO */
 .topo {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 15px;
     margin-bottom: 30px;
-    gap: 20px;
 }
 
 .topo h1 {
+    color: #1c4094;
     font-size: 28px;
-    color: #242b46;
 }
 
 .topo p {
@@ -106,36 +92,28 @@ body {
 }
 
 .perfil {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    background-color: white;
-    padding: 12px 18px;
+    background: white;
+    padding: 13px 20px;
     border-radius: 10px;
 }
 
-.perfil span {
-    font-size: 22px;
-}
-
-
-.imagem-boas-vindas {
-    width: 260px;
-    height: 180px;
-    flex-shrink: 0;
-}
-
-.imagem-boas-vindas img {
-    width: 460%;
-    height: 200%;
-    object-fit: cover;
+.boas-vindas {
+    background: #1c4094;
+    color: white;
+    padding: 45px 35px;
     border-radius: 12px;
-    display: block;
+    margin-bottom: 25px;
 }
 
-h1 {
-    margin-bottom: 20px;
-    
+.boas-vindas h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.boas-vindas p {
+    color: #e0e7ff;
+}
+
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -144,96 +122,135 @@ h1 {
 }
 
 .card {
-    background-color: white;
+    background: white;
     padding: 25px;
     border-radius: 12px;
-
     box-shadow: 0 3px 10px rgba(0,0,0,0.05);
-
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-3px);
-}
-
-.icone {
-    font-size: 30px;
     margin-bottom: 15px;
 }
 
 .card h3 {
-    color: #242b46;
-    margin-bottom: 10px;
+    color: #1c4094;
+    margin-bottom: 12px;
 }
 
 .card p {
     color: #777;
     font-size: 14px;
-    line-height: 1.5;
-    margin-bottom: 20px;
+    line-height: 1.6;
+    margin-bottom: 12px;
 }
 
-.card a {
+.card a,
+.vazio a {
     display: inline-block;
-
-    background-color: #45527e;
+    background: #1c4094;
     color: white;
-
-    text-decoration: none;
     padding: 10px 18px;
     border-radius: 7px;
+    text-decoration: none;
+    margin-top: 8px;
+}
 
+.botao {
+    background: #1c4094;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    cursor: pointer;
     font-size: 14px;
-    transition: 0.3s;
 }
 
-.card a:hover {
-    background-color: #6578b1;
+.botao:hover,
+.card a:hover,
+.vazio a:hover {
+    background: #294fa8;
 }
 
-.cursos h2 {
-    color: #242b46;
+.secao h2 {
+    color: #1c4094;
     margin-bottom: 20px;
 }
 
-.curso-vazio {
-    background-color: white;
-    padding: 35px;
+.vazio {
+    background: white;
+    padding: 45px 25px;
     border-radius: 12px;
     text-align: center;
 }
 
-.curso-vazio h3 {
-    margin-bottom: 10px;
-    color: #242b46;
+.vazio h3 {
+    color: #1c4094;
+    margin-bottom: 12px;
 }
 
-.curso-vazio p {
+.vazio p {
     color: #777;
-    line-height: 1.5;
 }
 
-/* TABLETS */
+.barra {
+    width: 100%;
+    height: 9px;
+    background: #e5e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.barra div {
+    height: 100%;
+    background: #1c4094;
+    border-radius: 10px;
+}
+
+.perfil-aluno {
+    max-width: 600px;
+    text-align: center;
+}
+
+.avatar {
+    background: #e8edfa;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    margin: 0 auto 15px;
+}
+
+.perfil-aluno h2 {
+    color: #1c4094;
+    margin-bottom: 8px;
+}
+
+.dados {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.dados div {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.dados strong {
+    color: #1c4094;
+}
+
+.dados p {
+    margin-top: 7px;
+}
+
 @media (max-width: 900px) {
-
     .cards {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
-
-    .sidebar {
-        width: 220px;
-    }
-
-    .imagem-boas-vindas {
-        width: 220px;
-        height: 160px;
-    }
-
 }
 
 @media (max-width: 650px) {
-
     .dashboard {
         flex-direction: column;
     }
@@ -242,12 +259,12 @@ h1 {
         width: 100%;
     }
 
-    .sidebar nav {
-        gap: 5px;
+    .sidebar h2 {
+        margin-bottom: 20px;
     }
 
-    .sair {
-        margin-top: 20px;
+    .sidebar form {
+        margin-top: 15px;
     }
 
     .conteudo {
@@ -260,21 +277,5 @@ h1 {
 
     .topo {
         flex-wrap: wrap;
-        gap: 15px;
     }
-
-    .boas-vindas {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .texto-boas-vindas {
-        width: 100%;
-    }
-
-    .imagem-boas-vindas {
-        width: 100%;
-        height: 180px;
-    }
-
 }

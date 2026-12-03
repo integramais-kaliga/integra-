@@ -19,19 +19,24 @@
 
             <h2>Login</h2>
 
-            <form id="formLogin">
+            <form id="formLogin" method="POST" action="{{ route('login') }}">
+                @csrf
 
                 <div class="campo">
-                    <input type="email" placeholder="Email:" required>
+                    <input type="email" name="email" placeholder="Email:" value="{{ old('email') }}" required>
                 </div>
 
                 <div class="campo campo-senha">
-                    <input type="password" id="senha" placeholder="Senha:" required>
+                    <input type="password" id="senha" name="password" placeholder="Senha:" required>
 
                     <button type="button" class="olho" onclick="mostrarSenha('senha', this)">
                         👁
                     </button>
                 </div>
+
+                @error('email')
+                    <p style="color: #e3342f; font-size: 14px; margin-bottom: 15px; text-align: left;">{{ $message }}</p>
+                @enderror
 
                 <button type="submit" class="btn-login">
                     ENTRAR
@@ -50,19 +55,15 @@
 
     <script>
         function mostrarSenha(id, botao) {
-
             const campo = document.getElementById(id);
 
             if (campo.type === 'password') {
                 campo.type = 'text';
                 botao.textContent = '◡';
-            }
-
-            else {
+            } else {
                 campo.type = 'password';
                 botao.textContent = '👁';
             }
-
         }
     </script>
 

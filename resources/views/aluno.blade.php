@@ -1,120 +1,57 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Área do Aluno | INTEGRA+</title>
-    <link rel="stylesheet" href="{{ asset('css/aluno.css') }}">
-</head>
-<body>
 
-    <div class="dashboard">
+@extends('aluno.layout')
 
-        <!-- MENU LATERAL -->
-        <aside class="sidebar">
+@section('titulo', 'Área do aluno')
 
-            <div class="logo">
-                <span class="cap">🎓</span>
-                <h2>INTEGRA<span>+</span></h2>
-            </div>
+@section('conteudo')
 
-            <nav>
-                <a href="#" class="ativo">🏠 Início</a>
-                <a href="#">📚 Meus cursos</a>
-                <a href="#">📋 Cursos disponíveis</a>
-                <a href="#">🏆 Certificados</a>
-                <a href="#">👤 Meu perfil</a>
-            </nav>
+<div class="boas-vindas">
+    <h2>Bem-vindo ao INTEGRA+!</h2>
+    <p>Seu aprendizado começa aqui.</p>
+</div>
 
-            <div class="sair">
-                <a href="{{ route('login') }}">🚪 Sair</a>
-            </div>
+<div class="cards">
 
-        </aside>
-
-        <!-- CONTEÚDO PRINCIPAL -->
-        <main class="conteudo">
-
-            <!-- TOPO -->
-            <header class="topo">
-                <div>
-                    <h1>Área do aluno</h1>
-                    <p>Bem-vindo ao INTEGRA+!</p>
-                </div>
-
-                <div class="perfil">
-                    <span>👤</span>
-                    <p>Aluno</p>
-                </div>
-            </header>
-
-            <!-- BOAS VINDAS COM IMAGEM -->
-            <section class="boas-vindas">
-
-                <div class="texto-boas-vindas">
-                    <h2>Olá, aluno! 👋</h2>
-
-                    <p>
-                        Bem-vindo à sua área de aprendizagem.
-                        Continue seus cursos e desenvolva novas habilidades!
-                    </p>
-                </div>
-
-                <div class="imagem-boas-vindas">
-                    <img src="{{ asset('BEM-VINDOS AO.png') }}" alt="Aluno estudando">
-                </div>
-
-            </section>
-
-            <!-- CARDS -->
-            <section class="cards">
-
-                <div class="card">
-                    <div class="icone">📚</div>
-                    <h3>Meus cursos</h3>
-                    <p>Acompanhe seus cursos em andamento.</p>
-                    <a href="#">Acessar</a>
-                </div>
-
-                <div class="card">
-                    <div class="icone">🔎</div>
-                    <h3>Explorar cursos</h3>
-                    <p>Encontre novos cursos para aprender.</p>
-                    <a href="#">Explorar</a>
-                </div>
-
-                <div class="card">
-                    <div class="icone">🏆</div>
-                    <h3>Certificados</h3>
-                    <p>Visualize seus certificados conquistados.</p>
-                    <a href="#">Visualizar</a>
-                </div>
-
-            </section>
-
-            <!-- ÁREA DE CURSOS -->
-            <section class="cursos">
-
-                <h2>Continue aprendendo</h2>
-
-                <div class="curso-vazio">
-
-                    <div class="icone">📖</div>
-
-                    <h3>Nenhum curso iniciado</h3>
-
-                    <p>
-                        Quando você se inscrever em um curso,
-                        ele aparecerá aqui.
-                    </p>
-
-                </div>
-
-            </section>
-
-        </main>
-
+    <div class="card">
+        <h3>Meus cursos</h3>
+        <p>{{ $totalCursos }} cursos inscritos.</p>
+        <a href="{{ route('aluno.meus-cursos') }}">Acessar</a>
     </div>
 
-</body>
-</html>
+    <div class="card">
+        <h3>Explorar cursos</h3>
+        <p>Encontre novos cursos para aprender.</p>
+        <a href="{{ route('aluno.disponiveis') }}">Explorar</a>
+    </div>
+
+    <div class="card">
+        <h3>Certificados</h3>
+        <p>{{ $totalCertificados }} certificados conquistados.</p>
+        <a href="{{ route('aluno.certificados') }}">Visualizar</a>
+    </div>
+
+</div>
+
+<div class="secao">
+
+    <h2>Continue aprendendo</h2>
+
+    @forelse($cursos as $curso)
+
+        <div class="card">
+            <h3>{{ $curso->nome }}</h3>
+            <p>Progresso: {{ $curso->progresso }}%</p>
+        </div>
+
+    @empty
+
+        <div class="vazio">
+            <h3>Nenhum curso iniciado</h3>
+            <p>Quando você se inscrever em um curso, ele aparecerá aqui.</p>
+        </div>
+
+    @endforelse
+
+</div>
+
+@endsection

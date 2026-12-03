@@ -1,0 +1,43 @@
+@extends('aluno.layout')
+
+@section('titulo', 'Área do aluno')
+
+@section('conteudo')
+
+<div class="boas-vindas">
+    <h2>Bem-vindo ao INTEGRA+!</h2>
+    <p>Seu aprendizado começa aqui.</p>
+</div>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Meus cursos</h3>
+        <p>{{ $totalCursos }} cursos inscritos.</p>
+        <a href="{{ route('aluno.meus-cursos') }}">Acessar</a>
+    </div>
+
+    <div class="card">
+        <h3>Explorar cursos</h3>
+        <p>Encontre novos cursos para aprender.</p>
+        <a href="{{ route('aluno.disponiveis') }}">Explorar</a>
+    </div>
+
+    <div class="card">
+        <h3>Certificados</h3>
+        <p>{{ $totalCertificados }} certificados conquistados.</p>
+        <a href="{{ route('aluno.certificados') }}">Visualizar</a>
+    </div>
+
+</div>
+
+<div class="secao">
+    <h2>Continue aprendendo</h2>
+
+    <div class="vazio">
+        <h3>Seus cursos estarão aqui!</h3>
+        <p>Acompanhe seus cursos e continue evoluindo.</p>
+    </div>
+</div>
+
+@endsection
