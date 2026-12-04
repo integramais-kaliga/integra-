@@ -18,7 +18,7 @@ body {
 
 .sidebar {
     width: 250px;
-    background: #242b46;
+    background: #1c4094;
     color: white;
     padding: 25px 20px;
     display: flex;
@@ -32,7 +32,7 @@ body {
 }
 
 .sidebar h2 span {
-    color: #8b9cf5;
+    color: hsl(62, 95%, 48%);
 }
 
 .sidebar nav {

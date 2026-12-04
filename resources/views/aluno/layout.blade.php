@@ -15,7 +15,7 @@
         <h2>🎓 INTEGRA<span>+</span></h2>
 
         <nav>
-            <a href="{{ route('aluno.inicio') }}">🏠 Início</a>
+            <a href="{{ route('aluno.inicio') }}">Início</a>
             <a href="{{ route('aluno.meus-cursos') }}">Meus cursos</a>
             <a href="{{ route('aluno.disponiveis') }}">Cursos disponíveis</a>
             <a href="{{ route('aluno.certificados') }}">Certificados</a>

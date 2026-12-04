@@ -4,9 +4,8 @@
 
 @section('conteudo')
 
-<div class="boas-vindas">
-    <h2>Bem-vindo ao INTEGRA+!</h2>
-    <p>Seu aprendizado começa aqui.</p>
+<div class="banner-container" style="margin-bottom: 20px;">
+    <img src="{{ asset('midias/banner.png') }}" alt="Bem-vindo ao INTEGRA+" style="width: 100%; height: auto; border-radius: 8px; display: block;">
 </div>
 
 <div class="cards">

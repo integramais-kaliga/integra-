@@ -1,13 +1,11 @@
-
 @extends('aluno.layout')
 
 @section('titulo', 'Área do aluno')
 
 @section('conteudo')
 
-<div class="boas-vindas">
-    <h2>Bem-vindo ao INTEGRA+!</h2>
-    <p>Seu aprendizado começa aqui.</p>
+<div class="banner-container" style="margin-bottom: 20px;">
+    <img src="{{ asset('img/banner.png') }}" alt="Bem-vindo ao INTEGRA+" style="width: 100%; max-height: 160px; object-fit: cover; border-radius: 8px;">
 </div>
 
 <div class="cards">
